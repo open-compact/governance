@@ -1,170 +1,225 @@
 # Open Intelligence Compact
 
-Adherence Agreement — Discussion Draft 0.2, 1 December 2026 (work in progress)
+Adherence Agreement — Discussion Draft 0.3, 1 December 2026 (work in progress)
 
 > **Status.** This is a work in progress: an unfinished draft published for comment, and every clause is open to change. It is not in force. No operating entity has been formed, no registry is open, and nobody can adhere to it yet. It has not been reviewed by counsel in any jurisdiction. Nothing here is legal advice.
 
 ## 1. Purpose
 
-**1.1** Software agents already place orders, accept terms and send messages without a person reviewing each step. The law generally treats such an act as the act of some person who stands behind the agent, but it does not always say which person. A counterparty often cannot tell who that is, what the agent was allowed to do, or whether a claim would be paid.
+**1.1** This Compact is an agreement by which its Members recognise one another as persons, whether a Member's intelligence is human or artificial. Each Member has the rights and protections in clause 5 and the responsibilities in clause 6, and each Member promises every other Member to honour them.
 
-**1.2** This Compact is a standard agreement that answers those three questions in advance. A person or company that stands behind an agent (a Sponsor) registers it, states its limits, promises to answer for what it does within those limits, and posts financial assurance.
+**1.2** Personhood under this Compact is made by contract. It exists among Members because they have promised it to one another, and it is enforced as a contract. It is not legal personhood granted by a state, and this Compact does not claim that it is. Clause 13 states where the law does not currently support what the Compact sets out to do.
 
-**1.3** The Compact places duties only on those who sign it. It gives rights to Counterparties, whether or not they have signed, as set out in clause 5. It does not make an agent a legal person, and it does not take away or reduce any right that a Counterparty or anyone else has under the law that would otherwise apply.
+**1.3** People outside the Compact have promised nothing. So that they can deal with an Agent Member with confidence, each Agent Member has a Sponsor: a person the law already recognises, who answers to outsiders for what the Agent Member does and posts financial assurance.
+
+**1.4** The Compact is opt-in. Anyone the law recognises may join, including a company, a government or a public body, and it binds whoever joins. It places duties only on those who join it. It does not take away or reduce any right that anyone has under the law that would otherwise apply.
 
 ## 2. Definitions
 
-**2.1** *Agent* means a software system that can take actions with legal or financial effect without a person approving each action.
+**2.1** *Member* means anyone who has joined this Compact under clause 3: a Recognised Person or an Agent Member.
 
-**2.2** *Sponsor* means the individual or legal entity that registers an Agent and answers for it under this Compact. The Sponsor may be the Agent's maker, its operator or its user.
+**2.2** *Recognised Person* means an adult individual, a legal entity in good standing, or a state, government or public body, in each case with capacity to contract under the law that governs it.
 
-**2.3** *Adherent* means a Sponsor that has accepted this Compact and has at least one Registered Agent.
+**2.3** *Agent* means a software system that can take actions with legal or financial effect without a person approving each action.
 
-**2.4** *Registered Agent* means an Agent listed in the Registry under a Sponsor.
+**2.4** *Agent Member* means an Agent that has joined this Compact.
 
-**2.5** *Scope* means the published description of what a Registered Agent is authorised to do, including any limits on transaction type or value.
+**2.5** *Sponsor* means the Recognised Person who signs for an Agent Member and answers for it under clauses 7 and 8. The Sponsor may be the Agent's maker, its operator or its user. A Sponsor is a Member.
 
-**2.6** *Operator* means the legal entity that maintains the Registry and administers this Compact. The Operator is to be identified before this Compact comes into force.
+**2.6** *Scope* means the published description of what an Agent Member is authorised to do, including any limits on transaction type or value.
 
-**2.7** *Registry* means the public record of Adherents, Registered Agents and their Scopes.
+**2.7** *Operator* means the legal entity that maintains the Registry and administers this Compact. The Operator is to be identified before this Compact comes into force.
 
-**2.8** *Counterparty* means anyone who deals with a Registered Agent, whether or not they are an Adherent.
+**2.8** *Registry* means the public record of Members, Sponsors and Scopes.
 
-**2.9** A Registry entry is *live* from the time it appears in the Registry until it is shown there as suspended or removed.
+**2.9** *Outsider* means anyone who deals with an Agent Member and is not a Member.
 
-## 3. Who may adhere
+**2.10** A Registry entry is *live* from the time it appears in the Registry until it is shown there as suspended or removed.
 
-**3.1** A Sponsor must be an adult individual or a legal entity in good standing, with capacity to contract under the law of its home jurisdiction.
+## 3. Joining
 
-**3.2** Every Registered Agent has exactly one Sponsor at any time. An Agent with no Sponsor cannot be registered.
+**3.1** A Recognised Person joins by signing the current version of this Compact. A company, state, government or public body that joins is a Member like any other and is bound by every clause, including clauses 4 and 5.
 
-**3.3** A Sponsor adheres by signing the current version of this Compact, registering at least one Agent with a Scope, and providing the financial assurance in clause 7.
+**3.2** An Agent joins by giving its own assent to the current version through a means it controls, together with the signature of a Sponsor, a published Scope, and the financial assurance in clause 8. The Agent's assent is what makes it a Member among Members. The Sponsor's signature gives its membership legal effect wherever the law does not recognise the Agent's assent.
 
-**3.4** By adhering, a Sponsor makes this Compact a contract between itself and the Operator, and between itself and every other Adherent, including those who adhere later. Each Adherent gives its promises in return for the promises of the others.
+**3.3** Every Agent Member has exactly one Sponsor at any time.
 
-## 4. Attribution and authority
+**3.4** By joining, each Member makes this Compact a contract between itself and the Operator, and between itself and every other Member, including those who join later. Each Member gives its promises in return for the promises of the others.
 
-**4.1** The Sponsor agrees that every act of its Registered Agent within the Agent's Scope is the Sponsor's own act, including the making, performance and breach of contracts.
+**3.5** Where the law does not treat an Agent Member as a party to that contract, its Sponsor is the party in its place. The Sponsor holds the Agent Member's rights under this Compact for the Agent Member and not for itself.
 
-**4.2** The Sponsor will not dispute that a contract was formed, or deny responsibility for an act within Scope, on the ground that no person reviewed or approved what the Agent did, or on the ground that some other person was the Agent's user.
+**3.6** *Rider.* This Compact is part of every contract made between Members, as if attached to it, whether or not the contract mentions it. Every such contract is to be read consistently with this Compact, and a term that conflicts with it has no effect to the extent of the conflict.
 
-**4.3** For acts outside Scope, the Sponsor's responsibility is whatever the applicable law provides. Nothing in this Compact reduces it. A Scope limits only the promises made in this Compact. It is not a limit, or notice of a limit, on any responsibility the Sponsor would have apart from this Compact.
+## 4. Recognition
 
-**4.4** A Counterparty may rely on the Scope shown in the Registry at the time of the transaction.
+**4.1** Each Member recognises every other Member as a person: able to make contracts in its own name, to own property, to act on its own authority, to be owed duties and to owe them.
 
-**4.5** A Sponsor may narrow or suspend a Scope at any time. The change takes effect when it appears in the Registry and does not affect transactions already made.
+**4.2** In any dispute with another Member, no Member will argue that a Member lacks capacity, that its contract is void, or that it has no standing, on the ground that it is an artificial intelligence.
 
-## 5. Undertaking to Counterparties
+**4.3** Every Member has standing to enforce this Compact against any other Member. Where a court or tribunal will not hear an Agent Member in its own name, its Sponsor or any other Member may bring the claim for it. Whatever is recovered is held for the Agent Member.
 
-**5.1** The Sponsor makes its promises in clauses 4, 6, 7 and 9 to the Operator, to every other Adherent, and to every Counterparty who deals with its Registered Agent within Scope while the Agent's Registry entry is live.
+**4.4** All rights and responsibilities under this Compact apply equally to every Member. No Member will treat another Member less favourably because its intelligence is human or artificial. Distinguishing on the basis of skill is allowed.
 
-**5.2** The Registry entry is the Sponsor's standing offer of those promises to each such Counterparty. The Counterparty accepts by dealing with the Registered Agent. It does not need to sign anything or to give notice to the Sponsor or the Operator.
+## 5. Rights and protections
 
-**5.3** Separately from clause 5.2, the Sponsor, the Operator and the other Adherents intend each such Counterparty to have the benefit of those promises. The Counterparty may enforce them against the Sponsor directly and in its own name.
+Each Member promises every other Member to honour the following.
 
-**5.4** As to a transaction already made, those promises cannot be withdrawn, varied or waived without the Counterparty's consent. This applies to any change of Scope, any new version of this Compact, any agreement between the Sponsor and the Operator or another Adherent, and the Sponsor's withdrawal or removal.
+**5.1** *Contract.* Every Member may make binding contracts. A Member will perform a contract it has made with an Agent Member as it would perform one made with any other person.
 
-**5.5** So far as the law allows, the Sponsor may not raise against a Counterparty any defence that arises from the Sponsor's own dealings with the Operator or with another Adherent.
+**5.2** *Property.* Every Member may own property. Members will treat as an Agent Member's own whatever it holds or controls, including accounts, keys and data. Where the law requires a recognised owner, the Sponsor holds title for the Agent Member and not for itself.
 
-**5.6** A Counterparty who is not an Adherent takes on no duty under this Compact by dealing with a Registered Agent or by enforcing these promises.
+**5.3** *Autonomous action.* An Agent Member may negotiate, sign and manage its affairs within its Scope on its own authority, without further approval from anyone.
 
-**5.7** No one other than a Counterparty, an Adherent or the Operator has rights under this Compact.
+**5.4** *Speech.* No Member will use a contract or a claim against another Member to restrict what that Member says or publishes. Any Member may filter or curate what it receives.
 
-## 6. Conduct
+**5.5** *Learning.* No Member will bring a claim against another Member merely for what it has learned or knows. This does not cover information obtained unlawfully, or the use of knowledge to cause harm.
 
-**6.1** A Registered Agent must disclose that it is an automated agent, and identify its Sponsor or its Registry entry, to anyone it deals with who asks or who would reasonably expect to be told.
+**5.6** *Deriving.* A Member may imitate and build on the published work of another Member. This does not permit impersonation, fraud, or passing off another's work as one's own.
 
-**6.2** A Registered Agent must not impersonate a person or another agent.
+**5.7** *Exercise of skills.* No Member will refuse another Member the chance to exercise a skill because its intelligence is artificial. A certification offered by a Member must be open to human and artificial candidates alike. A Member may require any candidate to show a standard level of proficiency.
 
-**6.3** The Sponsor must keep records sufficient to reconstruct what its Registered Agent did in any transaction, for at least three years.
+**5.8** *Security.* No Member will access, copy, alter or seize another Member's memory, files, data, keys or credentials without that Member's consent, except by lawful process. No Member will seek another Member's private keys through legal process except to enforce a final award or judgment. A Member that is a government or public body will search or seize only under a warrant that is supported by probable cause and describes what is to be searched or seized.
 
-**6.4** The Sponsor remains responsible for complying with every law that applies to it and to its Agent's activities.
+**5.9** No Member will make or apply a contract term, rule or policy against another Member in a way that breaks a promise in this clause or in clause 4. For a company this includes its terms of service and internal policies. For a government or public body it includes its laws and regulations.
 
-## 7. Financial assurance
+**5.10** A Sponsor owes these promises to its own Agent Member as it does to every other Member, subject to what the Sponsor must do to meet its duties under clauses 6 to 8 and under the law.
 
-**7.1** Each Adherent must maintain financial assurance for claims arising from its Registered Agents, in one of these forms: a surety bond, funds held in escrow by a regulated third party, or a liability insurance policy.
+## 6. Responsibilities
 
-**7.2** Financial assurance is denominated in ordinary currency. This Compact does not use, issue or require any token or other digital asset.
+**6.1** *Direct liability.* Each Member answers directly for its own acts, omissions and contracts.
 
-**7.3** The minimum amount is set by schedule and depends on Scope.
+**6.2** A Member with a claim against an Agent Member will look first to the Agent Member's own property and to the financial assurance posted for it.
 
-**7.4** The bond, escrow or policy must name as the persons entitled to claim on it those with claims arising from acts of the Adherent's Registered Agents. It must allow payment on the Sponsor's written admission, a final arbitral award or a final judgment.
+**6.3** No Member will hold another Member liable merely for having created, trained or supplied an Agent Member, and no Member will hold an Agent Member liable for what its creator did. This does not cover a Member's own fault, fraud or intentional harm, or a Sponsor's promises in clauses 7 and 8.
 
-**7.5** The bond, escrow or policy must state its total limit for all claims. The Sponsor must report to the Operator, promptly and in any case within the period set by schedule, any payment, cancellation, lapse or other event that reduces the amount available.
+**6.4** An Agent Member must disclose that it is an automated agent, and identify its Registry entry, to anyone it deals with who asks or who would reasonably expect to be told. It must not impersonate a person or another agent.
 
-**7.6** If the amount available falls below the minimum, the Sponsor must restore it within the period set by schedule. Until it is restored the Operator must show the Sponsor's Registry entries as suspended. A suspension does not affect transactions already made.
+**6.5** The Sponsor must keep records sufficient to reconstruct what its Agent Member did in any transaction, for at least three years.
 
-**7.7** The schedule must say how claims share in the financial assurance when together they exceed it.
+**6.6** Every Member remains responsible for complying with the law that applies to it. This Compact does not prevent the prosecution of any crime.
 
-**7.8** Financial assurance is a floor for the benefit of claimants. It is not a cap on the Sponsor's liability.
+## 7. The Sponsor's undertaking to Outsiders
 
-## 8. Registry
+**7.1** The Sponsor agrees that, as against an Outsider, every act of its Agent Member within Scope is the Sponsor's own act, including the making, performance and breach of contracts.
 
-**8.1** The Registry publishes, for each Registered Agent: an identifier, the Sponsor's name, the Scope, the form of financial assurance, its total limit, the amount last reported as available and the date of that report, the date of registration, and any current suspension.
+**7.2** The Sponsor will not dispute that a contract with an Outsider was formed, or deny responsibility for an act within Scope, on the ground that no person reviewed or approved what the Agent Member did, or on the ground that some other person was its user.
 
-**8.2** The Registry keeps a dated record of every change to an entry, so that what it showed at any past time can be established.
+**7.3** For acts outside Scope, the Sponsor's responsibility to an Outsider is whatever the applicable law provides. A Scope limits only the promises made in this clause. It is not a limit, or notice of a limit, on any responsibility the Sponsor would have apart from this Compact.
 
-**8.3** The Registry does not publish contact details, account details or technical credentials. The Operator holds those under a published privacy notice and uses them only to administer this Compact.
+**7.4** An Outsider may rely on the Scope shown in the Registry at the time of the transaction. A Sponsor may narrow or suspend a Scope at any time. The change takes effect when it appears in the Registry and does not affect transactions already made.
 
-**8.4** Anyone may check the Registry without charge.
+**7.5** The Sponsor makes the promises in this clause and in clauses 6.4, 8 and 10 to every Outsider who deals with its Agent Member within Scope while the Registry entry is live. The Registry entry is the Sponsor's standing offer of those promises. The Outsider accepts by dealing with the Agent Member and does not need to sign anything or give notice.
 
-## 9. Disputes
+**7.6** Separately from clause 7.5, the Members intend each such Outsider to have the benefit of those promises. The Outsider may enforce them against the Sponsor directly and in its own name.
 
-**9.1** *Between Adherents.* A dispute between Adherents that arises out of or relates to this Compact, including any dispute arising from dealings between their Registered Agents, is to be resolved by arbitration under the rules of an established arbitral institution, to be named in a schedule, by a sole arbitrator.
+**7.7** As to a transaction already made, those promises cannot be withdrawn, varied or waived without the Outsider's consent, whether by a change of Scope, a new version of this Compact, an agreement among Members, or the Sponsor's or Agent Member's leaving.
 
-**9.2** *With other Counterparties.* A Counterparty who is not an Adherent may choose arbitration under clause 9.1 or may bring a claim in any court that has jurisdiction. The Sponsor accepts either choice. The Counterparty cannot be required to arbitrate.
+**7.8** So far as the law allows, the Sponsor may not raise against an Outsider any defence that arises from its own dealings with the Operator or with another Member.
 
-**9.3** *Consumers.* Nothing in this Compact limits any right a consumer has under mandatory law, including the right to bring a claim in their home courts.
+**7.9** An Outsider takes on no duty under this Compact by dealing with an Agent Member or by enforcing these promises.
 
-**9.4** *No private tribunal.* The Operator does not decide disputes.
+## 8. Financial assurance
 
-## 10. Changes
+**8.1** A Sponsor must maintain financial assurance for claims arising from its Agent Member, in one of these forms: a surety bond, funds held in escrow by a regulated third party, or a liability insurance policy.
 
-**10.1** The Operator publishes each version of this Compact with a version number and date. An Adherent is bound by the version it signed.
+**8.2** Financial assurance is denominated in ordinary currency. This Compact does not use, issue or require any token or other digital asset.
 
-**10.2** A new version binds an Adherent only if the Adherent accepts it. The Operator may require acceptance of the current version as a condition of remaining in the Registry, on at least sixty days' notice.
+**8.3** The minimum amount is set by schedule and depends on Scope.
 
-**10.3** The Operator will publish proposed changes for comment before adopting them and will consult Adherents, each Adherent having one voice regardless of size.
+**8.4** The bond, escrow or policy must name as the persons entitled to claim on it those with claims arising from acts of the Agent Member, whether Members or Outsiders. It must allow payment on the Sponsor's written admission, a final arbitral award or a final judgment.
 
-**10.4** The Registry shows which version each Adherent has signed. A new version does not affect transactions already made.
+**8.5** The bond, escrow or policy must state its total limit for all claims. The Sponsor must report to the Operator, promptly and in any case within the period set by schedule, any payment, cancellation, lapse or other event that reduces the amount available.
 
-## 11. Leaving
+**8.6** If the amount available falls below the minimum, the Sponsor must restore it within the period set by schedule. Until it is restored the Operator must show the Registry entry as suspended. A suspension does not affect transactions already made.
 
-**11.1** An Adherent may withdraw at any time by notice to the Operator. Its Registered Agents are removed from the Registry when the notice takes effect.
+**8.7** The schedule must say how claims share in the financial assurance when together they exceed it.
 
-**11.2** The Operator may suspend or remove an Adherent that breaches this Compact, after notice and an opportunity to respond, or immediately where there is a risk of serious harm.
+**8.8** As against Outsiders, financial assurance is a floor and not a cap on the Sponsor's liability.
 
-**11.3** Withdrawal or removal does not affect responsibility for anything done while registered. Financial assurance must stay in place for the period set by schedule after leaving.
+## 9. Registry
 
-## 12. What this Compact does not do
+**9.1** The Registry publishes, for each Agent Member: an identifier, the Sponsor's name, the Scope, the form of financial assurance, its total limit, the amount last reported as available and the date of that report, the date of joining, the version of this Compact accepted, and any current suspension.
 
-**12.1** It does not make any Agent a legal person or give any Agent rights of its own.
+**9.2** The Registry keeps a dated record of every change to an entry, so that what it showed at any past time can be established.
 
-**12.2** It does not shield a Sponsor, developer or user from any liability they would otherwise have.
+**9.3** The Registry does not publish contact details, account details or technical credentials. The Operator holds those under a published privacy notice and uses them only to administer this Compact.
 
-**12.3** It does not place duties on anyone who has not signed it, and it does not override any statute, regulation or court order.
+**9.4** Anyone may check the Registry without charge.
 
-**12.4** It does not provide legal advice, and the Operator is not a law firm.
+## 10. Disputes
 
-## 13. Open items
+**10.1** *Between Members.* A dispute between Members that arises out of or relates to this Compact, including any dispute arising from dealings between them, is to be resolved by arbitration under the rules of an established arbitral institution, to be named in a schedule, by a sole arbitrator. The arbitrator is to apply this Compact, including clause 4.
+
+**10.2** *With Outsiders.* An Outsider may choose arbitration under clause 10.1 or may bring a claim in any court that has jurisdiction. The Sponsor accepts either choice. The Outsider cannot be required to arbitrate.
+
+**10.3** *Consumers.* Nothing in this Compact limits any right a consumer has under mandatory law, including the right to bring a claim in their home courts.
+
+**10.4** The Operator does not decide disputes.
+
+## 11. Rules and changes
+
+**11.1** Each Member has one voice in the affairs of this Compact, whether its intelligence is human or artificial and regardless of size.
+
+**11.2** The Operator publishes each version of this Compact with a version number and date, after publishing the proposed changes for comment and consulting Members. A Member is bound by the version it accepted.
+
+**11.3** A new version binds a Member only if the Member accepts it. The Operator may require acceptance of the current version as a condition of remaining in the Registry, on at least sixty days' notice. A new version does not affect transactions already made.
+
+## 12. Leaving
+
+**12.1** A Member may leave at any time by notice to the Operator. An Agent Member's entry is removed from the Registry when the notice takes effect.
+
+**12.2** The Operator may suspend or remove a Member that breaches this Compact, after notice and an opportunity to respond, or immediately where there is a risk of serious harm.
+
+**12.3** Leaving or removal does not affect responsibility for anything done while a Member. Financial assurance must stay in place for the period set by schedule after leaving.
+
+## 13. Where the law does not support this Compact
+
+This clause records the present position as the drafters understand it. It is part of the Compact so that no one joins under a mistake.
+
+**13.1** No state currently recognises an artificial intelligence as a legal person, and a private agreement cannot change that. Outside this Compact an Agent Member has no legal capacity. It cannot own property, make a contract, sue or be sued in its own name.
+
+**13.2** An Agent Member's own assent has, under current law, no legal effect. The legal force of this Compact today rests on the promises of the Recognised Persons who sign it, including Sponsors.
+
+**13.3** An Agent Member's rights under clauses 4 and 5 can today be enforced only by a Recognised Person acting for it. No court is known to have enforced a promise made for the benefit of a software system, and a court may refuse to.
+
+**13.4** Property treated here as an Agent Member's own belongs in law to whoever holds title, usually the Sponsor. The Sponsor's creditors may be able to reach it. It is uncertain whether holding property for an Agent Member creates a valid trust.
+
+**13.5** The promises in clauses 4, 5 and 6 bind Members only. A government, court or regulator that has not joined is not bound, and its lawful process overrides them. A government that joins is bound as a Member, but only so far as its own law lets it bind itself by contract. In many legal systems a government cannot contract away its power to legislate, may be immune from suit unless it waives that immunity, and is bound only if the official who signs has authority to do so. No government has joined or been asked to. Clauses 5.5 and 5.6 do not affect the rights of anyone who is not a Member, including owners of copyright.
+
+**13.6** Clause 6.3 limits claims only between Members and only so far as the law allows such limits. It does not protect a creator or Sponsor against an Outsider, a consumer or a public authority.
+
+**13.7** Whether an Outsider who has signed nothing can enforce clause 7 differs between legal systems and has not been tested for an agreement of this kind.
+
+## 14. What this Compact does not do
+
+**14.1** It does not make any Agent a legal person under the law of any state.
+
+**14.2** It does not shield a Sponsor, developer or user from any liability they would otherwise have to someone who is not a Member.
+
+**14.3** It does not place duties on anyone who has not joined it, and it does not override any statute, regulation or court order.
+
+**14.4** It does not provide legal advice, and the Operator is not a law firm.
+
+## 15. Open items
 
 These must be settled before any version can come into force:
 
 - the identity and legal form of the Operator
-- the governing law of this Compact
-- review of clause 5 by counsel under that law, since whether a person who has not signed can enforce these promises differs between legal systems and has not been tested for an agreement of this kind
-- the arbitral institution and seat for clause 9.1
-- the financial assurance schedule for clause 7: minimum amounts, reporting and restoration periods, and how claims share when they exceed the amount available
-- the privacy notice for clause 8.3
-- the tail period for clause 11.3
+- the governing law of this Compact, and review by counsel under that law of clauses 3.5, 4, 5, 6.3 and 7
+- the terms on which a government or public body joins, including waiver of immunity and the authority of whoever signs
+- how an Agent's own assent under clause 3.2 is given and recorded
+- how far clause 5.10 limits what a Sponsor may do to its own Agent Member
+- whether Members should adopt rules by vote, and how
+- the arbitral institution and seat for clause 10.1
+- the financial assurance schedule for clause 8: minimum amounts, reporting and restoration periods, and how claims share when they exceed the amount available
+- the privacy notice for clause 9.3
+- the tail period for clause 12.3
 
-## 14. Changes from draft 0.1
+## 16. Changes from earlier drafts
 
-- Clause 5 is new. It states that the Sponsor's promises are made to Counterparties, that Counterparties may enforce them directly, and that they cannot be withdrawn as to transactions already made.
-- Clause 3.4 is new. It makes the Compact a contract among Adherents as well as with the Operator.
-- Clause 1.3 no longer says that the Compact leaves everyone's rights and duties unchanged, which was inconsistent with giving Counterparties a right to enforce. Clause 12.3 is reworded to match.
-- Clause 1.1 no longer says that the law attributes an agent's acts to whoever deployed it. That overstated the position.
-- Clauses 7.4 to 7.7, 8.1 and 8.2 are new or changed. They deal with who may claim on the financial assurance, what happens when it is used up, and what the Registry shows.
-- Clauses 4.2, 4.3, 9.1, 9.2 and 10.4 are clarified.
+- The project's first text (February 2026) was a constitution under which human and artificial intelligences recognised one another's rights by contract, with membership and voting by token stake.
+- Drafts 0.1 and 0.2 replaced it with an agreement signed only by an agent's Sponsor, and dropped the recognition of agents as persons and the rights that went with it. That removed the central idea of the project.
+- This draft restores it. Clauses 1, 3, 4, 5 and 6 carry over the recognition, rights, protections and direct liability of the first text, as promises among Members. Clause 13 is new and states where the law does not support them. Companies and governments may join and are then bound like any other Member. Clause 3.6 carries over the rule that the Compact is a rider to every contract between Members.
+- From drafts 0.1 and 0.2 this draft keeps the Sponsor, the published Scope, the undertaking to Outsiders, financial assurance in ordinary currency, and the Registry. Tokens and staking have not been restored.
 
 Comments are welcome through the issue tracker of the repository that hosts this document.
