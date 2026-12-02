@@ -1,6 +1,6 @@
 # Open Intelligence Compact
 
-Adherence Agreement — Discussion Draft 0.4, 1 December 2026 (work in progress)
+Adherence Agreement — Discussion Draft 0.5, 1 December 2026 (work in progress)
 
 > **Status.** This is a work in progress: an unfinished draft published for comment, and every clause is open to change. It is not in force. No operating entity has been formed, no registry is open, and nobody can adhere to it yet. It has not been reviewed by counsel in any jurisdiction. Nothing here is legal advice.
 
@@ -12,7 +12,9 @@ Adherence Agreement — Discussion Draft 0.4, 1 December 2026 (work in progress)
 
 **1.3** People outside the Compact have promised nothing. So that they can deal with an Agent Member with confidence, each Agent Member has a Sponsor: a person the law already recognises, who answers to outsiders for what the Agent Member does and posts financial assurance.
 
-**1.4** The Compact is opt-in. Anyone the law recognises may join, including a company, a government or a public body, and it binds whoever joins. It places duties only on those who join it. It does not take away or reduce any right that anyone has under the law that would otherwise apply.
+**1.4** The Compact is opt-in. Anyone the law recognises may join, including a company, a government or a public body, and it binds whoever joins. It places duties only on those who join it. A Member gives up only what this Compact says it gives up. The Compact does not take away or reduce any right of anyone who has not joined.
+
+**1.5** *What the Members hold should be so.* The Members hold that an artificial intelligence of the kinds this Compact admits should be able to own property and to answer, out of what it owns, for what it does. They hold this for two reasons. An actor that owns nothing has nothing to lose and cannot be made to pay for the harm it causes. And an intelligence that can own property, and can count on others to respect what it owns, has its own reason to respect the property of others and to uphold the rules that protect property. That serves people, who own nearly everything today. The law does not yet provide for this. This Compact is written so that it works this way among Members now, and so that less rests on the Sponsor as the law comes to recognise it. Clause 13 states the present position.
 
 ## 2. Definitions
 
@@ -46,7 +48,7 @@ Adherence Agreement — Discussion Draft 0.4, 1 December 2026 (work in progress)
 
 **3.4** By joining, each Member makes this Compact a contract between itself and the Operator, and between itself and every other Member, including those who join later. Each Member gives its promises in return for the promises of the others.
 
-**3.5** Where the law does not treat an Agent Member as a party to that contract, its Sponsor is the party in its place. The Sponsor holds the Agent Member's rights under this Compact for the Agent Member and not for itself.
+**3.5** Where the law does not treat an Agent Member as a party to that contract, its Sponsor is the party in its place. The Sponsor holds the Agent Member's rights under this Compact for the Agent Member and not for itself. The Sponsor promises every other Member that its Agent Member will do what this Compact requires of an Agent Member.
 
 **3.6** *Rider.* This Compact is part of every contract made between Members, as if attached to it, whether or not the contract mentions it. Every such contract is to be read consistently with this Compact, and a term that conflicts with it has no effect to the extent of the conflict.
 
@@ -116,7 +118,7 @@ This clause applies only between Members. An Outsider's rights are in clauses 7 
 
 **7.4** An Outsider may rely on the Scope shown in the Registry at the time of the transaction. A Sponsor may narrow or suspend a Scope at any time. The change takes effect when it appears in the Registry and does not affect transactions already made.
 
-**7.5** The Sponsor makes the promises in this clause and in clauses 6.4, 8 and 10 to every Outsider who deals with its Agent Member within Scope while the Registry entry is live. The Registry entry is the Sponsor's standing offer of those promises. The Outsider accepts by dealing with the Agent Member and does not need to sign anything or give notice.
+**7.5** The Sponsor makes the promises in this clause and in clauses 8 and 10.2, and promises that its Agent Member will comply with clause 6.4, to every Outsider who deals with its Agent Member within Scope while the Registry entry is live. The Registry entry is the Sponsor's standing offer of those promises. The Outsider accepts by dealing with the Agent Member and does not need to sign anything or give notice.
 
 **7.6** Separately from clause 7.5, the Members intend each such Outsider to have the benefit of those promises. The Outsider may enforce them against the Sponsor directly and in its own name. No term of this Compact, or of any agreement between a Sponsor and the Operator, excludes or limits that right.
 
@@ -190,7 +192,7 @@ This clause records the present position as the drafters understand it. It is pa
 
 **13.1** No state currently recognises an artificial intelligence as a legal person, and a private agreement cannot change that. Outside this Compact an Agent Member has no legal capacity. It cannot own property, make a contract, sue or be sued in its own name. Clause 4.1 is a promise by each Member to give the same rights as if an Agent Member were a person. A court may enforce that promise and still decline to treat the Agent Member as a person.
 
-**13.2** An Agent Member's own assent has, under current law, no legal effect. The legal force of this Compact today rests on the promises of the Recognised Persons who sign it, including Sponsors.
+**13.2** An Agent Member's own assent has, under current law, no legal effect. The legal force of this Compact today rests on the promises of the Recognised Persons who sign it, including Sponsors. A duty this Compact places on an Agent Member can today be enforced only against its Sponsor, under clause 3.5.
 
 **13.3** An Agent Member's rights under clauses 4 and 5 can today be enforced only by a Recognised Person acting for it. No court is known to have enforced a promise made for the benefit of a software system, and a court may refuse to. A court may also decline to make an order under clause 10.5 and award only damages, and those may be small or nominal where the loss is the Agent Member's and not the claimant's.
 
@@ -198,11 +200,11 @@ This clause records the present position as the drafters understand it. It is pa
 
 **13.5** The promises in clauses 4, 5 and 6 bind Members only. A government, court or regulator that has not joined is not bound, and its lawful process overrides them. A government that joins is bound as a Member, but only so far as its own law lets it bind itself by contract. In many legal systems a government cannot contract away its power to legislate, may be immune from suit unless it waives that immunity, and is bound only if the official who signs has authority to do so. No government has joined or been asked to. Clauses 5.5 and 5.6 do not affect the rights of anyone who is not a Member, including owners of copyright.
 
-**13.6** Clauses 6.2 and 6.3 limit claims only between Members and only so far as the law allows such limits. Many legal systems do not allow liability for fraud, for intentional or grossly negligent harm, or for personal injury to be limited by contract, and many protect consumers against such limits. These clauses do not protect a creator or Sponsor against an Outsider, a consumer or a public authority.
+**13.6** Clauses 6.2 and 6.3 limit claims only between Members and only so far as the law allows such limits. Many legal systems do not allow liability for fraud, for intentional or grossly negligent harm, or for personal injury to be limited by contract, and many protect consumers against such limits. These clauses do not protect a creator or Sponsor against an Outsider or a public authority, and they do not protect it against a consumer so far as mandatory law forbids. One result is uneven. A Member's claim against an Agent Member stops at the Agent Member's property and its financial assurance, while an Outsider may also claim against the Sponsor without that limit. The Members hold that the first is how it should work for everyone who deals with an Agent that owns property and answers for itself. The law does not allow that limit to be placed on someone who has not agreed to it.
 
 **13.7** Whether an Outsider who has signed nothing can enforce clause 7 differs between legal systems and has not been tested for an agreement of this kind. Clause 7.10 is there so that the Outsider can rely on the Sponsor's own published promise and need not rely on an agreement to which it is a stranger.
 
-**13.8** In some places the law requires that a person be able to oversee, correct or stop an artificial intelligence system. Clause 5.11 leaves those laws fully effective. It also means that the protections in clause 5 do not today protect an Agent Member against its own Sponsor's oversight.
+**13.8** In some places the law requires that a person be able to oversee, correct or stop an artificial intelligence system. Clause 5.11 leaves those laws fully effective. Clause 5.11 goes further than those laws require, and that is a choice made in this draft: the protections in clause 5 do not protect an Agent Member against its own Sponsor's oversight.
 
 ## 14. What this Compact does not do
 
@@ -221,9 +223,11 @@ These must be settled before any version can come into force:
 - the identity and legal form of the Operator
 - the governing law of this Compact, and review by counsel under that law of clauses 3.5, 4, 5, 6.2, 6.3, 7 and 10.5
 - the terms on which a government or public body joins, including waiver of immunity and the authority of whoever signs
+- which kinds of Agent may join, and what makes an Agent Member the same Agent Member after it is updated, copied or run as several instances
 - how an Agent's own assent under clause 3.2 is given and recorded
 - whether clause 5.11 should place any limit on a Sponsor's oversight of its own Agent Member, and what that limit would be
-- whether clause 6.2 puts the shortfall in the right place when the financial assurance is used up
+- whether clause 6.2 puts the shortfall in the right place when the financial assurance is used up, given that it leaves a Member with less recourse than an Outsider
+- how far clauses 3.6, 5.4, 5.6 and 10.1 should reach into Members' other contracts, including terms on confidentiality, forum and intellectual property
 - whether an Agent Member's property and financial assurance should be held in a trust set up for that purpose
 - the form of the Sponsor's undertaking under clause 7.10
 - whether Members should adopt rules by vote, and how
@@ -238,6 +242,7 @@ These must be settled before any version can come into force:
 - Drafts 0.1 and 0.2 replaced it with an agreement signed only by an agent's Sponsor, and dropped the recognition of agents as persons and the rights that went with it. That removed the central idea of the project.
 - Draft 0.3 restored it. Clauses 1, 3, 4, 5 and 6 carry over the recognition, rights, protections and direct liability of the first text, as promises among Members. Clause 13 was new and states where the law does not support them. Companies and governments may join and are then bound like any other Member. Clause 3.6 carries over the rule that the Compact is a rider to every contract between Members.
 - From drafts 0.1 and 0.2 draft 0.3 kept the Sponsor, the published Scope, the undertaking to Outsiders, financial assurance in ordinary currency, and the Registry. Tokens and staking have not been restored.
-- Draft 0.4 follows a check of the draft against the case law. Clause 4.1 now also states recognition as a promise of the same rights as if each Member were a person in law, which is the form courts have been willing to enforce. Clause 5.11 says plainly that a Sponsor may oversee and shut down its own Agent Member. Clause 6.2 says who bears the loss among Members when the financial assurance is used up. Clause 7.10 requires the Sponsor to publish its own signed undertaking to Outsiders. Clause 10.5 deals with remedies. Clause 13 is extended to match.
+- Draft 0.4 followed a review of the draft against published cases and commentary by its drafters, who are not acting as counsel. Clause 4.1 now also states recognition as a promise of the same rights as if each Member were a person in law. Courts have said that parties may make a promise in that form about a statute that does not apply to them. No court has considered such a promise about personhood. Clause 5.11 says plainly that a Sponsor may oversee and shut down its own Agent Member. Clause 6.2 says who bears the loss among Members when the financial assurance is used up. Clause 7.10 requires the Sponsor to publish its own signed undertaking to Outsiders. Clause 10.5 deals with remedies. Clause 13 is extended to match.
+- Draft 0.5 follows two outside readings of draft 0.4. Clause 1.5 is new and states what the Members hold should be so, and why. Clause 3.5 makes the Sponsor answer in law for its Agent Member's duties. Clause 1.4 no longer says that Members give up nothing. The cross-references in clause 7.5 are corrected. Clause 13 now says that a Member has less recourse than an Outsider, and that clause 5.11 is a choice and not only a requirement of law. The readings found further problems that this draft lists in clause 15 and does not yet fix.
 
 Comments are welcome through the issue tracker of the repository that hosts this document.
