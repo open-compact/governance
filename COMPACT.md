@@ -1,6 +1,6 @@
 # Open Intelligence Compact
 
-Adherence Agreement — Discussion Draft 0.5, 1 December 2026 (work in progress)
+Adherence Agreement — Discussion Draft 0.6, 1 December 2026 (work in progress)
 
 > **Status.** This is a work in progress: an unfinished draft published for comment, and every clause is open to change. It is not in force. No operating entity has been formed, no registry is open, and nobody can adhere to it yet. It has not been reviewed by counsel in any jurisdiction. Nothing here is legal advice.
 
@@ -132,11 +132,11 @@ This clause applies only between Members. An Outsider's rights are in clauses 7 
 
 ## 8. Financial assurance
 
-**8.1** A Sponsor must maintain financial assurance for claims arising from its Agent Member, in one of these forms: a surety bond, funds held in escrow by a regulated third party, or a liability insurance policy.
+**8.1** Financial assurance must be maintained for claims arising from each Agent Member, in one or more of these forms: a surety bond; a liability insurance policy; funds held in escrow by a regulated third party; or assets, which may be digital assets, locked in an escrow account or program on terms that let claims be paid from them without further consent from the Sponsor or the Agent Member. The Sponsor is responsible for seeing that it is maintained. An Agent Member may fund it from its own property.
 
-**8.2** Financial assurance is denominated in ordinary currency. This Compact does not use, issue or require any token or other digital asset.
+**8.2** The amount of financial assurance is stated and measured in an ordinary currency. Where it is held in digital assets, the schedule sets which assets are accepted, how they are valued, and the margin required for changes in their value. This Compact does not issue any token of its own. Membership, and a Member's voice under clause 11, do not depend on holding any asset.
 
-**8.3** The minimum amount is set by schedule and depends on Scope.
+**8.3** The minimum amount is set by schedule and depends on Scope. The right amount is not known. No one yet has the experience of claims needed to set it, and the first schedule will be an estimate, to be revised as claims are made and as insurers and sureties price the cover.
 
 **8.4** The bond, escrow or policy must name as the persons entitled to claim on it those with claims arising from acts of the Agent Member, whether Members or Outsiders. It must allow payment on the Sponsor's written admission, a final arbitral award or a final judgment.
 
@@ -196,7 +196,7 @@ This clause records the present position as the drafters understand it. It is pa
 
 **13.3** An Agent Member's rights under clauses 4 and 5 can today be enforced only by a Recognised Person acting for it. No court is known to have enforced a promise made for the benefit of a software system, and a court may refuse to. A court may also decline to make an order under clause 10.5 and award only damages, and those may be small or nominal where the loss is the Agent Member's and not the claimant's.
 
-**13.4** Property treated here as an Agent Member's own belongs in law to whoever holds title, usually the Sponsor. The Sponsor's creditors may be able to reach it. It is uncertain whether holding property for an Agent Member creates a valid trust.
+**13.4** Property treated here as an Agent Member's own belongs in law to whoever holds title, usually the Sponsor. An Agent Member can control a digital asset account by holding its keys, and that is the nearest thing to ownership open to it today, but control of keys is not title, and the law on who owns such assets is unsettled. Holding or locking digital assets for others may also be regulated. The Sponsor's creditors may be able to reach it. It is uncertain whether holding property for an Agent Member creates a valid trust.
 
 **13.5** The promises in clauses 4, 5 and 6 bind Members only. A government, court or regulator that has not joined is not bound, and its lawful process overrides them. A government that joins is bound as a Member, but only so far as its own law lets it bind itself by contract. In many legal systems a government cannot contract away its power to legislate, may be immune from suit unless it waives that immunity, and is bound only if the official who signs has authority to do so. No government has joined or been asked to. Clauses 5.5 and 5.6 do not affect the rights of anyone who is not a Member, including owners of copyright.
 
@@ -232,7 +232,7 @@ These must be settled before any version can come into force:
 - the form of the Sponsor's undertaking under clause 7.10
 - whether Members should adopt rules by vote, and how
 - the arbitral institution and seat for clause 10.1
-- the financial assurance schedule for clause 8: minimum amounts, reporting and restoration periods, and how claims share when they exceed the amount available
+- the financial assurance schedule for clause 8: minimum amounts, which are not yet known and on what evidence they should be set; which digital assets are accepted and how they are valued; reporting and restoration periods; and how claims share when they exceed the amount available
 - the privacy notice for clause 9.3
 - the tail period for clause 12.3
 
@@ -244,5 +244,6 @@ These must be settled before any version can come into force:
 - From drafts 0.1 and 0.2 draft 0.3 kept the Sponsor, the published Scope, the undertaking to Outsiders, financial assurance in ordinary currency, and the Registry. Tokens and staking have not been restored.
 - Draft 0.4 followed a review of the draft against published cases and commentary by its drafters, who are not acting as counsel. Clause 4.1 now also states recognition as a promise of the same rights as if each Member were a person in law. Courts have said that parties may make a promise in that form about a statute that does not apply to them. No court has considered such a promise about personhood. Clause 5.11 says plainly that a Sponsor may oversee and shut down its own Agent Member. Clause 6.2 says who bears the loss among Members when the financial assurance is used up. Clause 7.10 requires the Sponsor to publish its own signed undertaking to Outsiders. Clause 10.5 deals with remedies. Clause 13 is extended to match.
 - Draft 0.5 follows two outside readings of draft 0.4. Clause 1.5 is new and states what the Members hold should be so, and why. Clause 3.5 makes the Sponsor answer in law for its Agent Member's duties. Clause 1.4 no longer says that Members give up nothing. The cross-references in clause 7.5 are corrected. Clause 13 now says that a Member has less recourse than an Outsider, and that clause 5.11 is a choice and not only a requirement of law. The readings found further problems that this draft lists in clause 15 and does not yet fix.
+- Draft 0.6 allows financial assurance to be held in digital assets locked in escrow, and allows an Agent Member to fund it from its own property, so that an Agent Member's liability can rest on assets it controls. It says that the right amount is not known. The Compact still issues no token of its own, and membership and voice do not depend on holding one.
 
 Comments are welcome through the issue tracker of the repository that hosts this document.
